@@ -1,4 +1,4 @@
-package com.exampleio.github.beisagasaul.notes_api;
+package com.io.github.beisagasaul.notes_api;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
